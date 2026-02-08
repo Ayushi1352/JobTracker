@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brand-primary: #6366f1;
+    --color-brand-secondary: #0f172a;
+    --color-brand-accent: #10b981;
+    --color-surface: #ffffff;
+    --color-surface-muted: #f8fafc;
+
+    --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+    body {
+        @apply bg-slate-50 text-slate-900 antialiased;
+        font-feature-settings: "cv02", "cv05", "cv11";
+    }
+}
+
+@layer components {
+    .premium-card {
+        @apply bg-white border border-slate-200/60 rounded-[2rem] shadow-sm hover:shadow-xl hover:shadow-indigo-500/5 transition-all duration-300;
+    }
+
+    .glass-morphism {
+        @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-lg;
+    }
+
+    .btn-primary {
+        @apply px-6 py-3 bg-indigo-600 text-white font-semibold rounded-2xl hover:bg-indigo-700 active:scale-[0.98] transition-all shadow-lg shadow-indigo-600/20;
+    }
+
+    .nav-item-active {
+        @apply bg-indigo-50 text-indigo-600 border-r-4 border-indigo-600;
+    }
+}
